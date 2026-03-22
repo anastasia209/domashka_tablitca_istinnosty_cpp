@@ -1,0 +1,1 @@
+# domashka_tablitca_istinnosty_cpp
